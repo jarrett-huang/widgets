@@ -16,7 +16,7 @@ export default function Copyright() {
         </a>
         <a
           className="flex items-center px-2 hover:opacity-80"
-          href="https://github.com/jarretthuang/widgets"
+          href="https://github.com/jarrett-huang/widgets"
           target="_blank"
         >
           <GitHubIcon fontSize="medium" />
